@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-white text-ink font-sans;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  ::selection {
+    background: #cfe7ff;
+    color: #1D1D1F;
+  }
+}
+
+@layer components {
+  .btn-pill {
+    @apply inline-flex items-center justify-center rounded-pill px-7 py-3 text-base font-medium transition-all duration-300 ease-apple;
+  }
+  .btn-primary {
+    @apply btn-pill bg-accent text-white hover:bg-[#005ec4] active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply btn-pill text-ink hover:bg-mist;
+  }
+  .card {
+    @apply rounded-3xl bg-white shadow-soft p-8 sm:p-10 transition-all duration-500 ease-apple;
+  }
+  .field {
+    @apply w-full rounded-2xl bg-mist px-5 py-4 text-ink placeholder:text-ink/40 outline-none focus:ring-2 focus:ring-accent/40 transition;
+  }
+  .option {
+    @apply flex items-start gap-3 w-full text-left rounded-2xl bg-mist px-5 py-4 hover:bg-[#ECECEF] transition cursor-pointer border border-transparent;
+  }
+  .option-selected {
+    @apply bg-white border-accent ring-2 ring-accent/20;
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fade-up 0.6s cubic-bezier(0.28, 0.16, 0.22, 1) both; }

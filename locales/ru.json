@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "AI Readiness — Насколько ваша компания готова к AI?",
+    "description": "10 вопросов о готовности компании к AI и автоматизации. Бесплатно, 3 минуты."
+  },
+  "nav": {
+    "languages": { "az": "AZ", "ru": "RU", "en": "EN" }
+  },
+  "hero": {
+    "title": "Насколько ваша компания готова к AI?",
+    "subtitle": "Оценка за 3 минуты. Персональный отчёт. Реальные цифры.",
+    "cta": "Начать оценку",
+    "note": "10 вопросов · бесплатно · отчёт придёт на ваш email"
+  },
+  "intake": {
+    "heading": "Несколько данных о компании",
+    "company": "Название компании",
+    "email": "Ваш email",
+    "name": "Имя контактного лица",
+    "size": "Размер компании",
+    "industry": "Отрасль",
+    "continue": "Продолжить",
+    "back": "Назад",
+    "errors": {
+      "required": "Это поле обязательно",
+      "email": "Введите корректный email"
+    },
+    "sizes": {
+      "1-10": "1–10",
+      "11-50": "11–50",
+      "51-200": "51–200",
+      "201-1000": "201–1 000",
+      "1000+": "1 000+"
+    },
+    "industries": {
+      "IT": "IT",
+      "Retail": "Ритейл",
+      "Finance": "Финансы",
+      "Manufacturing": "Производство",
+      "Healthcare": "Здравоохранение",
+      "Education": "Образование",
+      "Logistics": "Логистика",
+      "Other": "Другое"
+    }
+  },
+  "questions": {
+    "q1_digitization": {
+      "title": "Насколько ваши процессы оцифрованы сегодня?",
+      "hint": "1 = в основном на бумаге · 5 = полностью цифра",
+      "type": "scale"
+    },
+    "q2_routine": {
+      "title": "Сколько рутинной работы команды делают ежедневно?",
+      "options": {
+        "low": "Мало",
+        "medium": "Средне",
+        "high": "Много",
+        "critical": "Критически много"
+      }
+    },
+    "q3_systems": {
+      "title": "Какие системы уже используются?",
+      "hint": "Можно выбрать несколько",
+      "options": {
+        "CRM": "CRM",
+        "ERP": "ERP",
+        "BI": "BI / Аналитика",
+        "none": "Ни одной",
+        "other": "Другое"
+      }
+    },
+    "q4_ai": {
+      "title": "Используется ли AI / ML где-либо?",
+      "options": {
+        "none": "Нет",
+        "pilots": "Есть пилоты",
+        "partial": "В нескольких процессах",
+        "systemic": "Интегрировано системно"
+      }
+    },
+    "q5_time_loss": {
+      "title": "Где больше всего теряется время?",
+      "hint": "Можно выбрать несколько",
+      "options": {
+        "documents": "Документооборот",
+        "support": "Поддержка клиентов",
+        "reporting": "Отчётность",
+        "sales": "Продажи",
+        "hr": "HR",
+        "operations": "Операционка",
+        "analytics": "Аналитика"
+      }
+    },
+    "q6_routine_hours": {
+      "title": "Сколько часов в неделю на рутину тратит сотрудник",
+      "options": {
+        "<5": "Меньше 5",
+        "5-15": "5–15",
+        "15-40": "15–40",
+        "40+": "40+"
+      }
+    },
+    "q7_budget": {
+      "title": "Бюджет на цифровизацию в год",
+      "options": {
+        "none": "Нет",
+        "<10k": "До $10k",
+        "10k-50k": "$10k–$50k",
+        "50k-200k": "$50k–$200k",
+        "200k+": "$200k+"
+      }
+    },
+    "q8_team": {
+      "title": "Готовность команды к изменениям",
+      "options": {
+        "low": "Низкая",
+        "medium": "Средняя",
+        "high": "Высокая"
+      }
+    },
+    "q9_data": {
+      "title": "Есть ли внутренние данные для обучения моделей?",
+      "options": {
+        "none": "Нет",
+        "unstructured": "Есть, но не структурированы",
+        "structured": "Структурированы",
+        "data-lake": "Есть data lake",
+        "data-driven": "Компания data-driven"
+      }
+    },
+    "q10_goal": {
+      "title": "Главная цель внедрения AI",
+      "options": {
+        "savings": "Экономия",
+        "revenue": "Рост выручки",
+        "quality": "Качество",
+        "speed": "Скорость",
+        "competitive": "Конкурентное преимущество"
+      }
+    }
+  },
+  "progress": {
+    "label": "Вопрос {current} из {total}"
+  },
+  "analyzing": {
+    "title": "Анализируем ваши ответы…",
+    "subtitle": "Это займёт несколько секунд."
+  },
+  "result": {
+    "category": {
+      "Starter": "Starter",
+      "Explorer": "Explorer",
+      "Adopter": "Adopter",
+      "Leader": "Leader"
+    },
+    "categoryDescription": {
+      "Starter": "Вы в самом начале пути.",
+      "Explorer": "Базовая цифровизация есть, AI пока нет.",
+      "Adopter": "AI уже создаёт ценность — есть куда масштабировать.",
+      "Leader": "Вы data-driven. Время для следующего рубежа."
+    },
+    "scoreLabel": "Балл из 100",
+    "metrics": {
+      "hours": "Часов экономии в год",
+      "money": "Экономия в год, USD",
+      "weeks": "Недель до первых результатов"
+    },
+    "sentToEmail": "Подробный отчёт отправлен на ваш email.",
+    "calendlyHeading": "Хотите обсудить?",
+    "calendlySubtitle": "Забронируйте бесплатный 30-минутный звонок — обсудим конкретные следующие шаги.",
+    "again": "Пройти оценку ещё раз"
+  },
+  "errors": {
+    "submit": "Что-то пошло не так. Попробуйте ещё раз."
+  },
+  "email": {
+    "user": {
+      "subject": "Ваш отчёт AI Readiness",
+      "greeting": "Здравствуйте, {name}!",
+      "intro": "Ваша оценка готовности к AI для компании {company}.",
+      "scoreLabel": "Балл",
+      "categoryLabel": "Уровень зрелости",
+      "strengthsHeading": "Сильные стороны",
+      "growthHeading": "Зоны роста",
+      "quickWinsHeading": "Quick wins (2–4 недели)",
+      "roadmapHeading": "Roadmap",
+      "forecastHeading": "Прогноз",
+      "forecastHours": "До {hours} часов экономии в год",
+      "forecastMoney": "До ${money} экономии в год",
+      "ctaHeading": "Хотите обсудить внедрение?",
+      "ctaBody": "Просто ответьте на это письмо — назначим звонок.",
+      "signature": "— Асиф Ибрагимов"
+    },
+    "owner": {
+      "subject": "Новый лид: {company} ({category}, балл {score})",
+      "leadHeading": "Лид",
+      "scoreHeading": "Балл и категория",
+      "productsHeading": "Рекомендованные продукты",
+      "revenueHeading": "Оценка дохода",
+      "revenueMin": "Минимум",
+      "revenueRealistic": "Реалистично",
+      "revenueMax": "Максимум",
+      "readinessHeading": "Готовность к покупке",
+      "nextStepHeading": "Следующий шаг",
+      "nextStep": {
+        "pilot": "Pilot-предложение",
+        "demo": "Demo-звонок",
+        "price": "Прайс-лист",
+        "email": "Nurture-письмо"
+      },
+      "readiness": {
+        "low": "Низкая",
+        "medium": "Средняя",
+        "high": "Высокая"
+      },
+      "answersHeading": "Ответы клиента"
+    }
+  },
+  "products": {
+    "ai-chatbot-support": "AI чат-бот для поддержки клиентов",
+    "ai-document-agent": "AI-агент для документооборота",
+    "ai-reporting-agent": "AI-агент для отчётности и BI",
+    "ai-sales-assistant": "AI-ассистент для продаж",
+    "ai-hr-automation": "Автоматизация HR (скрининг резюме, онбординг)",
+    "rpa-process-automation": "RPA + AI для операционных процессов",
+    "predictive-analytics": "Платформа predictive analytics",
+    "crm-erp-implementation": "Внедрение CRM / ERP",
+    "data-platform-setup": "Построение data-платформы",
+    "ai-strategy-consulting": "AI-стратегия и консалтинг"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "AI Readiness — Şirkətiniz AI-a nə qədər hazırdır?",
+    "description": "Şirkətinizin AI və avtomatlaşdırmaya hazırlığı haqqında 10 sual. Pulsuz, 3 dəqiqə."
+  },
+  "nav": {
+    "languages": { "az": "AZ", "ru": "RU", "en": "EN" }
+  },
+  "hero": {
+    "title": "Şirkətiniz AI-a nə qədər hazırdır?",
+    "subtitle": "3 dəqiqəlik qiymətləndirmə. Şəxsi hesabat. Real rəqəmlər.",
+    "cta": "Qiymətləndirməni başlat",
+    "note": "10 sual · pulsuz · hesabat email-ə göndərilir"
+  },
+  "intake": {
+    "heading": "Şirkət haqqında bir neçə məlumat",
+    "company": "Şirkətin adı",
+    "email": "Email-iniz",
+    "name": "Əlaqə şəxsi",
+    "size": "Şirkətin ölçüsü",
+    "industry": "Sahə",
+    "continue": "Davam et",
+    "back": "Geri",
+    "errors": {
+      "required": "Bu sahə tələb olunur",
+      "email": "Düzgün email daxil edin"
+    },
+    "sizes": {
+      "1-10": "1–10",
+      "11-50": "11–50",
+      "51-200": "51–200",
+      "201-1000": "201–1 000",
+      "1000+": "1 000+"
+    },
+    "industries": {
+      "IT": "İT",
+      "Retail": "Pərakəndə",
+      "Finance": "Maliyyə",
+      "Manufacturing": "İstehsalat",
+      "Healthcare": "Səhiyyə",
+      "Education": "Təhsil",
+      "Logistics": "Logistika",
+      "Other": "Digər"
+    }
+  },
+  "questions": {
+    "q1_digitization": {
+      "title": "Prosesləriniz bu gün nə dərəcədə rəqəmsallaşıb?",
+      "hint": "1 = əsasən kağız üzərində · 5 = tam rəqəmsal",
+      "type": "scale"
+    },
+    "q2_routine": {
+      "title": "Komandanız gündəlik nə qədər rutin iş görür?",
+      "options": {
+        "low": "Az",
+        "medium": "Orta",
+        "high": "Çox",
+        "critical": "Kritik dərəcədə çox"
+      }
+    },
+    "q3_systems": {
+      "title": "Hansı sistemlər artıq istifadə olunur?",
+      "hint": "Bir neçəsini seçə bilərsiniz",
+      "options": {
+        "CRM": "CRM",
+        "ERP": "ERP",
+        "BI": "BI / Analitika",
+        "none": "Heç biri",
+        "other": "Digər"
+      }
+    },
+    "q4_ai": {
+      "title": "AI / ML hər hansı bir yerdə istifadə olunur?",
+      "options": {
+        "none": "Xeyr",
+        "pilots": "Bir neçə pilot var",
+        "partial": "Bir neçə prosesdə istifadə olunur",
+        "systemic": "Sistemli inteqrasiya edilib"
+      }
+    },
+    "q5_time_loss": {
+      "title": "Vaxt ən çox harada itirilir?",
+      "hint": "Bir neçəsini seçə bilərsiniz",
+      "options": {
+        "documents": "Sənəd dövriyyəsi",
+        "support": "Müştəri dəstəyi",
+        "reporting": "Hesabatlar",
+        "sales": "Satış",
+        "hr": "HR",
+        "operations": "Əməliyyat",
+        "analytics": "Analitika"
+      }
+    },
+    "q6_routine_hours": {
+      "title": "Hər işçi həftədə rutinə neçə saat sərf edir",
+      "options": {
+        "<5": "5-dən az",
+        "5-15": "5–15",
+        "15-40": "15–40",
+        "40+": "40+"
+      }
+    },
+    "q7_budget": {
+      "title": "Rəqəmsallaşma üçün illik büdcə",
+      "options": {
+        "none": "Yoxdur",
+        "<10k": "$10k-a qədər",
+        "10k-50k": "$10k–$50k",
+        "50k-200k": "$50k–$200k",
+        "200k+": "$200k+"
+      }
+    },
+    "q8_team": {
+      "title": "Komandanın dəyişikliyə hazırlığı",
+      "options": {
+        "low": "Aşağı",
+        "medium": "Orta",
+        "high": "Yüksək"
+      }
+    },
+    "q9_data": {
+      "title": "Modellərin öyrədilməsi üçün daxili verilənlər varmı?",
+      "options": {
+        "none": "Xeyr",
+        "unstructured": "Var, lakin strukturlaşdırılmayıb",
+        "structured": "Strukturlaşdırılıb",
+        "data-lake": "Data lake mövcuddur",
+        "data-driven": "Şirkət data-driven"
+      }
+    },
+    "q10_goal": {
+      "title": "AI-ı tətbiq etməyin əsas məqsədi",
+      "options": {
+        "savings": "Qənaət",
+        "revenue": "Gəlirin artması",
+        "quality": "Keyfiyyət",
+        "speed": "Sürət",
+        "competitive": "Rəqabət üstünlüyü"
+      }
+    }
+  },
+  "progress": {
+    "label": "{total} sualdan {current}-ci"
+  },
+  "analyzing": {
+    "title": "Cavablarınız analiz edilir…",
+    "subtitle": "Bu bir neçə saniyə çəkəcək."
+  },
+  "result": {
+    "category": {
+      "Starter": "Starter",
+      "Explorer": "Explorer",
+      "Adopter": "Adopter",
+      "Leader": "Leader"
+    },
+    "categoryDescription": {
+      "Starter": "Siz yolun başlanğıcındasınız.",
+      "Explorer": "Baza rəqəmsallaşma var, AI hələ tətbiq olunmayıb.",
+      "Adopter": "AI artıq dəyər yaradır — miqyaslandırmaq olar.",
+      "Leader": "Siz data-driven-siniz. Növbəti mərhələnin vaxtıdır."
+    },
+    "scoreLabel": "100-dən bal",
+    "metrics": {
+      "hours": "İllik qənaət edilən saatlar",
+      "money": "İllik qənaət, USD",
+      "weeks": "İlk nəticəyə qədər həftələr"
+    },
+    "sentToEmail": "Ətraflı hesabat email-inizə göndərildi.",
+    "calendlyHeading": "Müzakirə etmək istəyirsiniz?",
+    "calendlySubtitle": "Növbəti addımları müzakirə etmək üçün 30 dəqiqəlik pulsuz zəng təyin edin.",
+    "again": "Qiymətləndirməni yenidən keç"
+  },
+  "errors": {
+    "submit": "Nəsə alınmadı. Yenidən cəhd edin."
+  },
+  "email": {
+    "user": {
+      "subject": "Sizin AI Readiness hesabatınız",
+      "greeting": "Salam, {name}!",
+      "intro": "{company} üçün AI-a hazırlıq qiymətləndirməniz.",
+      "scoreLabel": "Bal",
+      "categoryLabel": "Yetkinlik səviyyəsi",
+      "strengthsHeading": "Güclü tərəflər",
+      "growthHeading": "İnkişaf zonaları",
+      "quickWinsHeading": "Quick wins (2–4 həftə)",
+      "roadmapHeading": "Roadmap",
+      "forecastHeading": "Proqnoz",
+      "forecastHours": "İldə {hours} saatadək qənaət",
+      "forecastMoney": "İldə ${money} qədər qənaət",
+      "ctaHeading": "Tətbiq etməyi müzakirə etmək istəyirsiniz?",
+      "ctaBody": "Bu məktuba cavab yazın — biz zəng planlaşdıracağıq.",
+      "signature": "— Asif İbrahimov"
+    },
+    "owner": {
+      "subject": "Yeni lid: {company} ({category}, bal {score})",
+      "leadHeading": "Lid",
+      "scoreHeading": "Bal və kateqoriya",
+      "productsHeading": "Tövsiyə olunan məhsullar",
+      "revenueHeading": "Gəlir proqnozu",
+      "revenueMin": "Minimum",
+      "revenueRealistic": "Realistik",
+      "revenueMax": "Maksimum",
+      "readinessHeading": "Alış hazırlığı",
+      "nextStepHeading": "Növbəti addım",
+      "nextStep": {
+        "pilot": "Pilot təklifi",
+        "demo": "Demo zəng",
+        "price": "Qiymət siyahısı",
+        "email": "Nurture məktubu"
+      },
+      "readiness": {
+        "low": "Aşağı",
+        "medium": "Orta",
+        "high": "Yüksək"
+      },
+      "answersHeading": "Müştərinin cavabları"
+    }
+  },
+  "products": {
+    "ai-chatbot-support": "Müştəri dəstəyi üçün AI çat-bot",
+    "ai-document-agent": "Sənəd dövriyyəsi üçün AI agent",
+    "ai-reporting-agent": "Hesabatlar və BI üçün AI agent",
+    "ai-sales-assistant": "Satış üçün AI assistent",
+    "ai-hr-automation": "HR avtomatlaşdırma (rezümələrin yoxlanılması, onboarding)",
+    "rpa-process-automation": "Əməliyyat üçün RPA + AI",
+    "predictive-analytics": "Predictive analytics platforması",
+    "crm-erp-implementation": "CRM / ERP tətbiqi",
+    "data-platform-setup": "Data platformasının qurulması",
+    "ai-strategy-consulting": "AI strategiyası və konsaltinq"
+  }
+}

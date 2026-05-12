@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "AI Readiness — How prepared is your company?",
+    "description": "A 10-question assessment of your company's AI and automation readiness. Free, takes 3 minutes."
+  },
+  "nav": {
+    "languages": { "az": "AZ", "ru": "RU", "en": "EN" }
+  },
+  "hero": {
+    "title": "How ready is your company for AI?",
+    "subtitle": "A 3-minute assessment. A personalized report. Real numbers.",
+    "cta": "Begin assessment",
+    "note": "10 questions · free · we email you the full report"
+  },
+  "intake": {
+    "heading": "A few details about your company",
+    "company": "Company name",
+    "email": "Your email",
+    "name": "Contact name",
+    "size": "Company size",
+    "industry": "Industry",
+    "continue": "Continue",
+    "back": "Back",
+    "errors": {
+      "required": "This field is required",
+      "email": "Enter a valid email address"
+    },
+    "sizes": {
+      "1-10": "1–10",
+      "11-50": "11–50",
+      "51-200": "51–200",
+      "201-1000": "201–1,000",
+      "1000+": "1,000+"
+    },
+    "industries": {
+      "IT": "IT",
+      "Retail": "Retail",
+      "Finance": "Finance",
+      "Manufacturing": "Manufacturing",
+      "Healthcare": "Healthcare",
+      "Education": "Education",
+      "Logistics": "Logistics",
+      "Other": "Other"
+    }
+  },
+  "questions": {
+    "q1_digitization": {
+      "title": "How digitized are your processes today?",
+      "hint": "1 = mostly on paper · 5 = fully digital",
+      "type": "scale"
+    },
+    "q2_routine": {
+      "title": "How much routine work do your teams do daily?",
+      "options": {
+        "low": "Very little",
+        "medium": "Some",
+        "high": "A lot",
+        "critical": "Critical amount"
+      }
+    },
+    "q3_systems": {
+      "title": "Which systems are already in place?",
+      "hint": "Select all that apply",
+      "options": {
+        "CRM": "CRM",
+        "ERP": "ERP",
+        "BI": "BI / Analytics",
+        "none": "None",
+        "other": "Other"
+      }
+    },
+    "q4_ai": {
+      "title": "Is AI or ML already used anywhere?",
+      "options": {
+        "none": "Not at all",
+        "pilots": "A few pilots",
+        "partial": "Used across several processes",
+        "systemic": "Deeply integrated"
+      }
+    },
+    "q5_time_loss": {
+      "title": "Where does most time get lost?",
+      "hint": "Select all that apply",
+      "options": {
+        "documents": "Document workflows",
+        "support": "Customer support",
+        "reporting": "Reporting",
+        "sales": "Sales",
+        "hr": "HR",
+        "operations": "Operations",
+        "analytics": "Analytics"
+      }
+    },
+    "q6_routine_hours": {
+      "title": "Hours per week spent on routine work, per employee",
+      "options": {
+        "<5": "Less than 5",
+        "5-15": "5–15",
+        "15-40": "15–40",
+        "40+": "40+"
+      }
+    },
+    "q7_budget": {
+      "title": "Annual budget for digitization",
+      "options": {
+        "none": "None",
+        "<10k": "Up to $10k",
+        "10k-50k": "$10k–$50k",
+        "50k-200k": "$50k–$200k",
+        "200k+": "$200k+"
+      }
+    },
+    "q8_team": {
+      "title": "How ready is the team for change?",
+      "options": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      }
+    },
+    "q9_data": {
+      "title": "Do you have internal data to train models?",
+      "options": {
+        "none": "No",
+        "unstructured": "Yes, but unstructured",
+        "structured": "Structured",
+        "data-lake": "Data lake in place",
+        "data-driven": "Fully data-driven"
+      }
+    },
+    "q10_goal": {
+      "title": "Your main reason for adopting AI",
+      "options": {
+        "savings": "Cost savings",
+        "revenue": "Revenue growth",
+        "quality": "Quality",
+        "speed": "Speed",
+        "competitive": "Competitive edge"
+      }
+    }
+  },
+  "progress": {
+    "label": "Question {current} of {total}"
+  },
+  "analyzing": {
+    "title": "Analyzing your answers…",
+    "subtitle": "This will take a few seconds."
+  },
+  "result": {
+    "category": {
+      "Starter": "Starter",
+      "Explorer": "Explorer",
+      "Adopter": "Adopter",
+      "Leader": "Leader"
+    },
+    "categoryDescription": {
+      "Starter": "You're at the beginning of the journey.",
+      "Explorer": "Solid digital foundations, AI not yet at work.",
+      "Adopter": "AI is creating value — there's room to scale.",
+      "Leader": "You're data-driven. Time for the next frontier."
+    },
+    "scoreLabel": "Score out of 100",
+    "metrics": {
+      "hours": "Hours saved per year",
+      "money": "Annual savings, USD",
+      "weeks": "Weeks to first results"
+    },
+    "sentToEmail": "A detailed report has been sent to your email.",
+    "calendlyHeading": "Want to talk it through?",
+    "calendlySubtitle": "Book a free 30-minute call to map next steps for your company.",
+    "again": "Take the assessment again"
+  },
+  "errors": {
+    "submit": "Something went wrong. Please try again."
+  },
+  "email": {
+    "user": {
+      "subject": "Your AI Readiness Report",
+      "greeting": "Hi {name},",
+      "intro": "Here is your AI readiness assessment for {company}.",
+      "scoreLabel": "Score",
+      "categoryLabel": "Maturity",
+      "strengthsHeading": "Strengths",
+      "growthHeading": "Growth areas",
+      "quickWinsHeading": "Quick wins (2–4 weeks)",
+      "roadmapHeading": "Roadmap",
+      "forecastHeading": "Forecast",
+      "forecastHours": "Up to {hours} hours saved per year",
+      "forecastMoney": "Up to ${money} saved per year",
+      "ctaHeading": "Want to discuss implementation?",
+      "ctaBody": "Just reply to this email — we'll set up a call.",
+      "signature": "— Asif Ibrahimov"
+    },
+    "owner": {
+      "subject": "New lead: {company} ({category}, score {score})",
+      "leadHeading": "Lead",
+      "scoreHeading": "Score & maturity",
+      "productsHeading": "Recommended products",
+      "revenueHeading": "Revenue estimate",
+      "revenueMin": "Minimum",
+      "revenueRealistic": "Realistic",
+      "revenueMax": "Maximum",
+      "readinessHeading": "Purchase readiness",
+      "nextStepHeading": "Next step",
+      "nextStep": {
+        "pilot": "Pilot proposal",
+        "demo": "Demo call",
+        "price": "Price guide",
+        "email": "Nurture email"
+      },
+      "readiness": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "answersHeading": "Client answers"
+    }
+  },
+  "products": {
+    "ai-chatbot-support": "AI chatbot for customer support",
+    "ai-document-agent": "AI agent for document workflows",
+    "ai-reporting-agent": "AI agent for reporting and BI",
+    "ai-sales-assistant": "AI sales assistant",
+    "ai-hr-automation": "HR automation (resume screening, onboarding)",
+    "rpa-process-automation": "RPA + AI for operational processes",
+    "predictive-analytics": "Predictive analytics platform",
+    "crm-erp-implementation": "CRM / ERP implementation",
+    "data-platform-setup": "Data platform setup",
+    "ai-strategy-consulting": "AI strategy consulting"
+  }
+}
